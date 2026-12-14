@@ -1,7 +1,7 @@
 declare global {
   namespace NodeJS {
     interface ProcessEnv {
-      PORT: string;
+      PORT: string | number;
       NODE_ENV: "development" | "test" | "production";
       DB_DRIVER: "mysql" | "mariadb" | "postgresql" | "sqlite";
       DB_NAME: string;
